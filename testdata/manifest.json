@@ -1,0 +1,16 @@
+{
+  "tracks": [
+    {
+      "fixture": "track-a",
+      "title": "SDET Sunrise",
+      "artist": "QA Ensemble",
+      "album": "Regression Sessions"
+    },
+    {
+      "fixture": "track-b",
+      "title": "SDET Midnight",
+      "artist": "QA Ensemble",
+      "album": "Regression Sessions"
+    }
+  ]
+}
