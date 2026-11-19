@@ -1,6 +1,5 @@
 # Koel Backlog (koel-sdet)
-Directory structure
-I would give you a real SDET onboarding backlog centered on the risks that matter most in a music application: users must be able to sign in, find music, play it, manage playlists, and retain their personal data without exposing it to another user.
+This repository is a similation of a real SDET onboarding backlog centered on the risks that matter most in a music application: users must be able to sign in, find music, play it, manage playlists, and retain their personal data without exposing it to another user.
 
 Below is that backlog, a repository structure, working starter code, and step-by-step execution instructions using your tools.
 
