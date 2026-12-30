@@ -1,14 +1,11 @@
 # Koel Backlog (koel-sdet)
 This repository is a similation of a real SDET onboarding backlog centered on the risks that matter most in a music application: users must be able to sign in, find music, play it, manage playlists, and retain their personal data without exposing it to another user.
 
-Below is that backlog, a repository structure, working starter code, and step-by-step execution instructions using your tools.
+Below is that backlog, a repository structure, working starter code, and step-by-step execution instructions using my tools.
 
-Two important boundaries before we start:
+An important boundaries before I start:
 
-- I’m adopting the perspective of your SDET manager, not claiming to be employed by Koel or to know its private backlog.
-- I retrieved your target URL, but the page requires JavaScript, so the retrieval did not reveal its rendered controls, deployed version, or actual network traffic. I therefore cannot honestly provide “verified live selectors” or claim I executed tests against it. The tasks below are grounded in Koel’s actual documented capabilities and APIs, with an explicit discovery step to confirm what your particular deployment supports. [qa.koel](https://qa.koel.app/#!/home)
-
-Koel’s upstream application uses Laravel and Vue and supports music-library scanning, playback, playlists, and other features. Not every upstream feature necessarily exists in your QA deployment or its edition. [github](https://github.com/koel/koel)
+I’m adopting the perspective of a SDET manager, not claiming to be employed by Koel or to know its private backlog.
 
 # Part 1 — Your actual SDET task backlog
 
