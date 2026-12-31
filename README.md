@@ -58,9 +58,7 @@ Do not infer permission to modify shared data from the fact that a site is publi
 
 # Part 2 — GitHub repository and test framework
 
-GitHub is currently disconnected in your available connectors. To create the repository through this interface, connect GitHub through Settings → Connectors, then retry.
-
-For now, here is the repository structure you can create yourself. I have not created a remote repository.
+Here is the repository structure you can create yourself.
 
 ## 2.1 Repository structure
 
